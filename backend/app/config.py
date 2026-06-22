@@ -22,6 +22,14 @@ class Settings(BaseSettings):
     db_pool_min: int
     db_pool_max: int
 
+    log_db_host: str
+    log_db_port: int
+    log_db_name: str
+    log_db_user: str
+    log_db_password: str
+    log_db_pool_min: int
+    log_db_pool_max: int
+
     embedding_model: str
     loki_url: str
 
